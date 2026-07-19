@@ -1,0 +1,6 @@
+{
+  "name": "HealthMate AI",
+  "description": "A premium AI healthcare assistant for families to understand symptoms, manage medicine, track records, and locate care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

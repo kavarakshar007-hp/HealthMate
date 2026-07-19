@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-editorial-primary: #2A5B7E;
+  --color-editorial-secondary: #50B498;
+  --color-editorial-mint: #E6F4F1;
+  --color-editorial-bg: #FDFCFB;
+  --color-editorial-dark: #1A232E;
+  --color-editorial-red: #F97066;
+  --color-editorial-warm: #F5EFEB;
+  
+  /* Map standard colors so that existing tailwind classes styled with sky or emerald can get a high-quality editorial theme mapping automatically! */
+  --color-sky-50: #EBF3F6;
+  --color-sky-100: #D3E4EC;
+  --color-sky-200: #A8C9DA;
+  --color-sky-300: #7DAFC8;
+  --color-sky-400: #5794B3;
+  --color-sky-500: #3C7C9E;
+  --color-sky-600: #2A5B7E;
+  --color-sky-700: #1F435E;
+  --color-sky-800: #152E41;
+  --color-sky-900: #0D1D29;
+  
+  --color-emerald-50: #F0F9F6;
+  --color-emerald-100: #E6F4F1;
+  --color-emerald-200: #C2E7DD;
+  --color-emerald-300: #9ED9C9;
+  --color-emerald-400: #76C9B3;
+  --color-emerald-500: #50B498;
+  --color-emerald-600: #3E947A;
+  --color-emerald-700: #2E725E;
+  --color-emerald-800: #1F5142;
+  --color-emerald-900: #123329;
+  
+  --color-rose-50: #FFF3F2;
+  --color-rose-100: #FFE4E2;
+  --color-rose-200: #FFCDCA;
+  --color-rose-300: #FFAFB1;
+  --color-rose-400: #FF8A8A;
+  --color-rose-500: #F97066;
+  --color-rose-600: #D9544B;
+  --color-rose-700: #B73B33;
+  --color-rose-800: #942520;
+  --color-rose-900: #701411;
+  
+  --color-slate-50: #FDFCFB;
+  --color-slate-100: #F5EFEB;
+  --color-slate-200: #EADFD7;
+  --color-slate-300: #D8C7BC;
+  --color-slate-400: #A49286;
+  --color-slate-500: #75675D;
+  --color-slate-600: #564B43;
+  --color-slate-700: #3B332D;
+  --color-slate-800: #28211D;
+  --color-slate-900: #1A232E;
+}
+
+/* Base Editorial Page styling overrides */
+body {
+  background-color: #FDFCFB;
+  color: #1A232E;
+  font-family: var(--font-sans);
+}
+
+/* Custom Editorial Accent class */
+.editorial-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Glassmorphism utility with Editorial Warm border */
+.glass-panel {
+  background: rgba(253, 252, 251, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(42, 91, 126, 0.08);
+}
+
+.dark-glass-panel {
+  background: rgba(26, 35, 46, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Elegant Editorial Card Border and Subtle Shading */
+.editorial-card {
+  background: #FDFCFB;
+  border: 1px solid #EADFD7;
+  box-shadow: 0 4px 20px -2px rgba(42, 91, 126, 0.04);
+  border-radius: 20px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(42, 91, 126, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(42, 91, 126, 0.3);
+}
+
+/* Pulse animation for record indicators */
+@keyframes heartPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+.heart-pulse {
+  animation: heartPulse 2s infinite ease-in-out;
+}
